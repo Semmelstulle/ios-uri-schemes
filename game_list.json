@@ -474,5 +474,20 @@
     "appStoreID": 6477413486,
     "bundleID": "com.unept.leveldevil",
     "uriScheme": "com.unept.leveldevil://"
+  },
+  {
+    "_comment": "contributed by Semmelstulle",
+    "name": "",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/7e/0a/cc7e0afc-5d17-a423-63cd-f14f0c8761a3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+    "appStoreID": 1615755735,
+    "bundleID": "uk.co.hellogames.nms"
+  },
+  {
+    "_comment": "contributed by Semmelstulle",
+    "name": "",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/6d/00/ed6d0032-db96-1f28-654b-dc03b2702919/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+    "appStoreID": 6841177668,
+    "bundleID": "com.mojang.minecraft-dungeons.live",
+    "uriScheme": "dungeons://"
   }
 ]
